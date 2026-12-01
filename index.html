@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monu General Store | Gurugram</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f5f7fa;color:#222}
+header{background:#087b42;color:white;text-align:center;padding:28px 15px}
+header h1{font-size:30px}
+header p{margin-top:8px}
+nav{background:#075d35;padding:13px;text-align:center}
+nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
+section{padding:30px 16px;max-width:1100px;margin:auto}
+h2{text-align:center;color:#087b42;margin-bottom:20px}
+.about{text-align:center;line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.product{background:white;border-radius:12px;overflow:hidden;text-align:center;padding-bottom:12px;box-shadow:0 2px 8px #ddd}
+.product img{width:100%;height:125px;object-fit:cover}
+.product p{padding:8px;font-weight:bold}
+.contact{text-align:center;line-height:2}
+.btn{display:inline-block;background:#087b42;color:white;padding:12px 20px;border-radius:8px;text-decoration:none;margin:8px}
+.whatsapp{background:#128c4a}
+footer{background:#075d35;color:white;text-align:center;padding:20px}
+@media(max-width:550px){.grid{grid-template-columns:repeat(2,1fr)}header h1{font-size:24px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Monu General Store</h1>
+<p>आपकी रोजमर्रा की जरूरतों का भरोसेमंद स्टोर</p>
+</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="home" class="about">
+<h2>हमारी दुकान</h2>
+<p>Monu General Store में आपका स्वागत है। यहां आपको Grocery और Daily Needs के सामान मिलेंगे।</p>
+<p><b>पता:</b> Old Railway Road, Gurugram</p>
+</section>
+<section id="products">
+<h2>हमारे 30 Products</h2>
+<div class="grid" id="gallery"></div>
+</section>
+<section id="contact" class="contact">
+<h2>संपर्क करें</h2>
+<p><b>दुकान:</b> Monu General Store</p>
+<p><b>फोन:</b> +91 98918 21800</p>
+<p><b>पता:</b> Old Railway Road, Gurugram</p>
+<a class="btn" href="tel:+919891821800">Call Now</a>
+<a class="btn whatsapp" href="https://wa.me/919891821800" target="_blank">WhatsApp Enquiry</a>
+<br>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Monu+General+Store+Old+Railway+Road+Gurugram" target="_blank">Google Maps Location</a>
+</section>
+<footer>© 2026 Monu General Store</footer>
+<script>
+const products=[
+["आटा","atta"],["चावल","rice"],["दाल","lentils"],["चीनी","sugar"],["नमक","salt"],
+["तेल","cooking oil"],["चाय","tea"],["कॉफी","coffee"],["बिस्कुट","biscuits"],["नूडल्स","noodles"],
+["साबुन","soap"],["शैम्पू","shampoo"],["टूथपेस्ट","toothpaste"],["टूथब्रश","toothbrush"],["डिटर्जेंट","detergent"],
+["हैंडवॉश","hand wash"],["फिनाइल","floor cleaner"],["मसाले","spices"],["हल्दी","turmeric"],["मिर्च पाउडर","chili powder"],
+["जीरा","cumin"],["ब्रेड","bread"],["दूध","milk"],["जैम","jam"],["केचप","ketchup"],
+["पोहा","poha"],["सूजी","semolina"],["चना","chickpeas"],["राजमा","kidney beans"],["टिश्यू","tissue paper"]
+];
+document.getElementById("gallery").innerHTML=products.map(([name,search])=>`
+<div class="product">
+<img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=400&auto=format&fit=crop" alt="${name}" loading="lazy">
+<p>${name}</p>
+</div>`).join("");
+</script>
+</body>
+</html>
